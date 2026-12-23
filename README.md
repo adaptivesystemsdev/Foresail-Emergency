@@ -16,7 +16,7 @@ It needs a public node and your wallet, and nothing of ours.
 
 ## What it does
 
-1. Finds your stakes in the current contracts. For stakes from before 23 December 2026 there is [a file of its own](https://adaptivesystemsdev.github.io/Foresail-Emergency/v4.html).
+1. Finds your stakes in the current contracts and in the pair before them. For stakes in v3 and v4 there is [a file of its own](https://adaptivesystemsdev.github.io/Foresail-Emergency/v4.html).
 2. **Pay me out** collects every win and refund.
 3. If a market is over and nobody has brought its result, **Bring the result** finds the deciding Chainlink round, settles the market and pays you, in one transaction. The contract checks the round itself.
 4. No wallet in this browser? Type your address and you get the transaction to send from any other wallet.
@@ -32,7 +32,8 @@ The page may talk to three public nodes only; its content policy blocks everythi
 
 | | Markets | Regatta |
 |---|---|---|
-| **v5** (now) | [`0x11F6Dd68De50997f12089D74F325D8e19F022Ad5`](https://sepolia.basescan.org/address/0x11F6Dd68De50997f12089D74F325D8e19F022Ad5) | [`0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa`](https://sepolia.basescan.org/address/0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa) |
+| **v6** (now) | [`0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41`](https://sepolia.basescan.org/address/0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41) | [`0x3116E6437f65A9Fb53296A93Bf27ef426028c524`](https://sepolia.basescan.org/address/0x3116E6437f65A9Fb53296A93Bf27ef426028c524) |
+| v5, also in this file | [`0x11F6Dd68De50997f12089D74F325D8e19F022Ad5`](https://sepolia.basescan.org/address/0x11F6Dd68De50997f12089D74F325D8e19F022Ad5) | [`0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa`](https://sepolia.basescan.org/address/0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa) |
 | v4, in [`v4.html`](v4.html) | [`0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42`](https://sepolia.basescan.org/address/0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42) | [`0xf3134dfAFb097B0a343c83A85df675f7512d9ef8`](https://sepolia.basescan.org/address/0xf3134dfAFb097B0a343c83A85df675f7512d9ef8) |
 | v3, in [`v4.html`](v4.html) | [`0xa2c5d6641A189311fA89CafB64fAe5B098Ac0930`](https://sepolia.basescan.org/address/0xa2c5d6641A189311fA89CafB64fAe5B098Ac0930) | [`0xd4E9D9f6E872F2042959dcAa147B8B24DAe17D61`](https://sepolia.basescan.org/address/0xd4E9D9f6E872F2042959dcAa147B8B24DAe17D61) |
 
@@ -41,7 +42,7 @@ The page may talk to three public nodes only; its content policy blocks everythi
 With [Foundry](https://getfoundry.sh), for a settled market (anybody may send it; the money goes to `YOU`):
 
 ```sh
-cast send 0x11F6Dd68De50997f12089D74F325D8e19F022Ad5 "claim(uint256,address)" MARKET_ID YOU \
+cast send 0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41 "claim(uint256,address)" MARKET_ID YOU \
   --rpc-url https://sepolia.base.org --interactive
 ```
 
