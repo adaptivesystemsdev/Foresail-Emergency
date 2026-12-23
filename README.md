@@ -1,0 +1,49 @@
+<div align="center">
+
+<img src="logo-mark.svg" width="72" alt="Foresail: a boat with a green and a red sail">
+
+# Foresail: the way out
+
+One HTML file that shows everything [Foresail](https://foresail.adaptivesystems.dev)'s contracts hold for your wallet, and pays it out.
+It needs a public node and your wallet, and nothing of ours.
+
+**[Open it](https://adaptivesystemsdev.github.io/Foresail-Emergency/)** or, better, save [`index.html`](index.html) now and open it from your own disk when you need it.
+
+</div>
+
+> [!NOTE]
+> Foresail runs on **Base Sepolia with test money**. This file is for that network until there is a mainnet version.
+
+## What it does
+
+1. Finds your stakes in the current contracts and in the earlier ones.
+2. **Pay me out** collects every win and refund.
+3. If a market is over and nobody has brought its result, **Bring the result** finds the deciding Chainlink round, settles the market and pays you, in one transaction. The contract checks the round itself.
+4. No wallet in this browser? Type your address and you get the transaction to send from any other wallet.
+
+If Chainlink has no fresh price for a market, everybody can take their stake back three days after its end. A running market cannot be left early.
+
+## What it never does
+
+It never asks for a recovery phrase or a private key. Payouts go to the wallet that staked, never to an address typed into this page.
+The page may talk to three public nodes only; its content policy blocks everything else.
+
+## Contracts on Base Sepolia
+
+| | Markets | Regatta |
+|---|---|---|
+| **v4** (now) | [`0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42`](https://sepolia.basescan.org/address/0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42) | [`0xf3134dfAFb097B0a343c83A85df675f7512d9ef8`](https://sepolia.basescan.org/address/0xf3134dfAFb097B0a343c83A85df675f7512d9ef8) |
+| v3 | [`0xa2c5d6641A189311fA89CafB64fAe5B098Ac0930`](https://sepolia.basescan.org/address/0xa2c5d6641A189311fA89CafB64fAe5B098Ac0930) | [`0xd4E9D9f6E872F2042959dcAa147B8B24DAe17D61`](https://sepolia.basescan.org/address/0xd4E9D9f6E872F2042959dcAa147B8B24DAe17D61) |
+
+## Without any page
+
+With [Foundry](https://getfoundry.sh), for a settled market in v4 (anybody may send it; the money goes to `YOU`):
+
+```sh
+cast send 0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42 "claim(uint256,address)" MARKET_ID YOU \
+  --rpc-url https://sepolia.base.org --interactive
+```
+
+For a race: `claim(uint256,uint256,address)` on the Regatta with the race, the currency (0 USDC, 1 EURC, 2 ETH, 3 cbBTC) and your address.
+
+<div align="center"><sub>How Foresail works: <a href="https://github.com/adaptivesystemsdev/Foresail-Docs">Foresail-Docs</a></sub></div>
