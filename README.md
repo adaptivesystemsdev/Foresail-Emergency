@@ -4,7 +4,7 @@
 
 # Foresail: the way out
 
-One HTML file that shows everything [Foresail](https://foresail.adaptivesystems.dev)'s contracts hold for your wallet, and pays it out.
+One HTML file that shows everything [Foresail](https://foresail.xyz)'s contracts hold for your wallet, and pays it out.
 It needs a public node and your wallet, and nothing of ours.
 
 **[Open it](https://adaptivesystemsdev.github.io/Foresail-Emergency/)** or, better, save [`index.html`](index.html) now and open it from your own disk when you need it.
