@@ -16,12 +16,12 @@ It needs a public node and your wallet, and nothing of ours.
 
 ## What it does
 
-1. Finds your stakes in the current contracts and in the three pairs before them. For stakes in v3 and v4 there is [a file of its own](https://adaptivesystemsdev.github.io/Foresail-Emergency/v4.html).
+1. Finds your stakes in the current contracts. Earlier ones have files of their own that never change: [v5 to v8](https://adaptivesystemsdev.github.io/Foresail-Emergency/v8.html), [v3 and v4](https://adaptivesystemsdev.github.io/Foresail-Emergency/v4.html).
 2. **Pay me out** collects every win and refund.
-3. If a market is over and nobody has brought its result, **Bring the result** finds the deciding Chainlink round, settles the market and pays you, in one transaction. The contract checks the round itself.
+3. If a market is over and nobody has brought its result, **Bring the result** finds the deciding price, settles the market and pays you, in one transaction. The contract checks it itself.
 4. No wallet in this browser? Type your address and you get the transaction to send from any other wallet.
 
-If Chainlink has no fresh price for a market, everybody can take their stake back three days after its end. A running market cannot be left early.
+If there is no fresh price for a market, everybody can take their stake back three days after its end. A running market cannot be left early.
 
 ## What it never does
 
@@ -32,10 +32,11 @@ The page may talk to three public nodes only; its content policy blocks everythi
 
 | | Markets | Regatta |
 |---|---|---|
-| **v8** (now) | [`0xF544e78631C47cf577DC7C2575016C80D6925F75`](https://sepolia.basescan.org/address/0xF544e78631C47cf577DC7C2575016C80D6925F75) | [`0x73A3E3805bE48e556bB516383370633A4aE202fA`](https://sepolia.basescan.org/address/0x73A3E3805bE48e556bB516383370633A4aE202fA) |
-| v7, also in this file | [`0x3004750a9bf0e30BA4591B2992673202Faa055E1`](https://sepolia.basescan.org/address/0x3004750a9bf0e30BA4591B2992673202Faa055E1) | [`0x1AC9d11C7d8857c9431705B1A68539d791b98580`](https://sepolia.basescan.org/address/0x1AC9d11C7d8857c9431705B1A68539d791b98580) |
-| v6, also in this file | [`0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41`](https://sepolia.basescan.org/address/0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41) | [`0x3116E6437f65A9Fb53296A93Bf27ef426028c524`](https://sepolia.basescan.org/address/0x3116E6437f65A9Fb53296A93Bf27ef426028c524) |
-| v5, also in this file | [`0x11F6Dd68De50997f12089D74F325D8e19F022Ad5`](https://sepolia.basescan.org/address/0x11F6Dd68De50997f12089D74F325D8e19F022Ad5) | [`0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa`](https://sepolia.basescan.org/address/0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa) |
+| **v9** (now) | [`0x2C9fBf091a61c74764A59811819B21619060d4b1`](https://sepolia.basescan.org/address/0x2C9fBf091a61c74764A59811819B21619060d4b1) | [`0xD808050101F3b34397ffC2F6b75d471c95B7Acf4`](https://sepolia.basescan.org/address/0xD808050101F3b34397ffC2F6b75d471c95B7Acf4) |
+| v8, in [`v8.html`](v8.html) | [`0xF544e78631C47cf577DC7C2575016C80D6925F75`](https://sepolia.basescan.org/address/0xF544e78631C47cf577DC7C2575016C80D6925F75) | [`0x73A3E3805bE48e556bB516383370633A4aE202fA`](https://sepolia.basescan.org/address/0x73A3E3805bE48e556bB516383370633A4aE202fA) |
+| v7, in [`v8.html`](v8.html) | [`0x3004750a9bf0e30BA4591B2992673202Faa055E1`](https://sepolia.basescan.org/address/0x3004750a9bf0e30BA4591B2992673202Faa055E1) | [`0x1AC9d11C7d8857c9431705B1A68539d791b98580`](https://sepolia.basescan.org/address/0x1AC9d11C7d8857c9431705B1A68539d791b98580) |
+| v6, in [`v8.html`](v8.html) | [`0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41`](https://sepolia.basescan.org/address/0xe6Fc42316C5cC5AeDBc57e6038020Bd4B1959e41) | [`0x3116E6437f65A9Fb53296A93Bf27ef426028c524`](https://sepolia.basescan.org/address/0x3116E6437f65A9Fb53296A93Bf27ef426028c524) |
+| v5, in [`v8.html`](v8.html) | [`0x11F6Dd68De50997f12089D74F325D8e19F022Ad5`](https://sepolia.basescan.org/address/0x11F6Dd68De50997f12089D74F325D8e19F022Ad5) | [`0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa`](https://sepolia.basescan.org/address/0x9cFeEC33081f43Ff2552140611465b7c5D73D6aa) |
 | v4, in [`v4.html`](v4.html) | [`0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42`](https://sepolia.basescan.org/address/0xf7A6f9B8802B44F3e9730cbc3579883F0893bD42) | [`0xf3134dfAFb097B0a343c83A85df675f7512d9ef8`](https://sepolia.basescan.org/address/0xf3134dfAFb097B0a343c83A85df675f7512d9ef8) |
 | v3, in [`v4.html`](v4.html) | [`0xa2c5d6641A189311fA89CafB64fAe5B098Ac0930`](https://sepolia.basescan.org/address/0xa2c5d6641A189311fA89CafB64fAe5B098Ac0930) | [`0xd4E9D9f6E872F2042959dcAa147B8B24DAe17D61`](https://sepolia.basescan.org/address/0xd4E9D9f6E872F2042959dcAa147B8B24DAe17D61) |
 
@@ -44,7 +45,7 @@ The page may talk to three public nodes only; its content policy blocks everythi
 With [Foundry](https://getfoundry.sh), for a settled market (anybody may send it; the money goes to `YOU`):
 
 ```sh
-cast send 0xF544e78631C47cf577DC7C2575016C80D6925F75 "claim(uint256,address)" MARKET_ID YOU \
+cast send 0x2C9fBf091a61c74764A59811819B21619060d4b1 "claim(uint256,address)" MARKET_ID YOU \
   --rpc-url https://sepolia.base.org --interactive
 ```
 
