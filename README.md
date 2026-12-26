@@ -32,7 +32,8 @@ The page may talk to three public nodes only; its content policy blocks everythi
 
 | | Markets | Regatta |
 |---|---|---|
-| **v13** (now) | [`0xa76cf688820cb95Ac5219E4cF8110f55d56C4e4a`](https://sepolia.basescan.org/address/0xa76cf688820cb95Ac5219E4cF8110f55d56C4e4a) | [`0x9A35A621018c3663c117ceF38CeBB79660E76942`](https://sepolia.basescan.org/address/0x9A35A621018c3663c117ceF38CeBB79660E76942) |
+| **v14** (now) | [`0x0304Cd7265a058fD8501A0F57d5580B60B213C64`](https://sepolia.basescan.org/address/0x0304Cd7265a058fD8501A0F57d5580B60B213C64) | [`0xc89d495FA60aEA46A998E808e7Ee8D1A7458f528`](https://sepolia.basescan.org/address/0xc89d495FA60aEA46A998E808e7Ee8D1A7458f528) |
+| v13, of one evening, no file: what is left in it is paid out once a day until 5 January 2027 | [`0xa76cf688820cb95Ac5219E4cF8110f55d56C4e4a`](https://sepolia.basescan.org/address/0xa76cf688820cb95Ac5219E4cF8110f55d56C4e4a) | [`0x9A35A621018c3663c117ceF38CeBB79660E76942`](https://sepolia.basescan.org/address/0x9A35A621018c3663c117ceF38CeBB79660E76942) |
 | v12, in [`v12a.html`](v12a.html) | [`0xB3E1c647aA615821018DB6d616c0F8b9A4207597`](https://sepolia.basescan.org/address/0xB3E1c647aA615821018DB6d616c0F8b9A4207597) | [`0xf41c3fdD9C2Cf7610a1817A773ac60fa03F72bfa`](https://sepolia.basescan.org/address/0xf41c3fdD9C2Cf7610a1817A773ac60fa03F72bfa) |
 | v11, second pair, in [`v11b.html`](v11b.html) | [`0x9fDB1E06B98C58C8C9a0e7dB3eBF56989C58d17A`](https://sepolia.basescan.org/address/0x9fDB1E06B98C58C8C9a0e7dB3eBF56989C58d17A) | [`0xcB5BA1598380d8FeD591BEf0fbfe976C5dbb58e2`](https://sepolia.basescan.org/address/0xcB5BA1598380d8FeD591BEf0fbfe976C5dbb58e2) |
 | v11 of 24 December, first pair, in [`v11a.html`](v11a.html) | [`0xfAD74E6aDa0B7c14c0b0F756C53c802b89a6062c`](https://sepolia.basescan.org/address/0xfAD74E6aDa0B7c14c0b0F756C53c802b89a6062c) | [`0xc491d45bf6c024139EC0d6d78eb556d883269D81`](https://sepolia.basescan.org/address/0xc491d45bf6c024139EC0d6d78eb556d883269D81) |
@@ -50,7 +51,7 @@ The page may talk to three public nodes only; its content policy blocks everythi
 With [Foundry](https://getfoundry.sh), for a settled market (anybody may send it; the money goes to `YOU`):
 
 ```sh
-cast send 0xa76cf688820cb95Ac5219E4cF8110f55d56C4e4a "claim(uint256,address)" MARKET_ID YOU \
+cast send 0x0304Cd7265a058fD8501A0F57d5580B60B213C64 "claim(uint256,address)" MARKET_ID YOU \
   --rpc-url https://sepolia.base.org --interactive
 ```
 
